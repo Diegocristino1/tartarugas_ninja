@@ -1,0 +1,88 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #fff;
+    background-color: #111;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.header {
+    background: #000;
+    padding: 20px 0;
+}
+
+.header .logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #00ff99;
+}
+
+.nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.hero {
+    background: url('https://wallpapers.com/images/high/teenage-mutant-ninja-turtles-movie-poster-8wk7kpw3e3hpu3g1.webp') no-repeat center/cover;
+    text-align: center;
+    padding: 150px 20px;
+}
+
+.hero h2 {
+    font-size: 2.5rem;
+    color: #00ff99;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #00ff99;
+    color: #000;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+.cards, .planos-lista {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card, .plano {
+    background: #222;
+    padding: 20px;
+    border-radius: 10px;
+    flex: 1;
+    min-width: 250px;
+}
+
+.plano.destaque {
+    background: #00ff99;
+    color: #000;
+}
+
+.faq-item {
+    background: #222;
+    margin: 10px 0;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.footer {
+    text-align: center;
+    background: #000;
+    padding: 20px;
+    color: #888;
+}
